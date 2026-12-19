@@ -40,12 +40,10 @@ PRODUCT_PACKAGES += \
     PixelConfigOverlayCommon \
     PixelContactsProvider \
     PixelDeviceDiagnostics \
-    PixelDocumentsUIGoogleOverlay \
     PixelLauncherNoGestureHintOverlay \
     PixelLauncherOverlayCustom \
     PixelSettingsGoogle \
     PixelSettingsProvider \
-    PixelSetupWizardOverlayExpressive \
     PixelSystemUIGoogle \
     PixelTeleService \
     PixelTelecom \
